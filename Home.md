@@ -38,7 +38,7 @@ if __name__ == "__main__":
 
 But that's quite ugly, doesn't it? You will see all 9 images of sin(i * x) function, but only one at a time and after you close it, it will have never been shown again. Also, you can stack all this charts into figure, but that need some skill :-)
 
-With this exact plugin, it allows to do this
+With this plugin, it can be done in more elegant way
 
 ```Python
 from interactive_matplotlib import interactive
