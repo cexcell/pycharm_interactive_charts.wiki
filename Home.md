@@ -20,7 +20,7 @@ You will see something like that:
 ![Non -interactive](http://drive.google.com/uc?export=view&id=0B6IyJYTLLzzbNGVOb2k2am9UNzA)
 
 But if you decide that you want not only sin(x) function, but sin(2*x), sin(3*x) and so on.
-Of course, you can do something like that
+Of course, you can do make this kind of code
 
 ```Python
 from matplotlib import pylab as plt
