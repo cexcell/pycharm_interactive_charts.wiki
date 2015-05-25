@@ -1,7 +1,7 @@
 Welcome to the pycharm_interactive_charts wiki!
 # Usage
 
-For example, you have a foo function that draw some function's chart.
+For example, you have a foo function that draw some function's chart, for example, sinus.
 
 ```Python
 from matplotlib import pylab as plt
@@ -19,7 +19,7 @@ if __name__ == "__main__":
 You will see something like that:
 ![Non -interactive](http://drive.google.com/uc?export=view&id=0B6IyJYTLLzzbNGVOb2k2am9UNzA)
 
-But if you decide that you want not only sin(x) function, but sin(2*x), sin(3*x) and so on.
+But if you decide that you want not only `sin(x)` function, but `sin(2*x)`, `sin(3*x)` and so on.
 Of course, you can do make this kind of code
 
 ```Python
@@ -36,7 +36,7 @@ if __name__ == "__main__":
         foo(i)
 ```
 
-But that's quite ugly, doesn't it? You will see all 9 images of sin(i * x) function, but only one at a time and after you close it, it will have never been shown again. Also, you can stack all this charts into figure, but that need some skill :-)
+But that's quite ugly, doesn't it? You will see all 9 images of `sin(i * x)` function, but only one at a time and after you close it, it will have never been shown again. Also, you can stack all this charts into figure, but that need some skill :-)
 
 With this plugin, it can be done in more elegant way
 
