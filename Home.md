@@ -1,6 +1,6 @@
 Welcome to the pycharm_interactive_charts wiki!
 # Usage
-
+## Basic
 For example, you have a foo function that draw some function's chart, for example, sinus.
 
 ```Python
@@ -56,8 +56,42 @@ if __name__ == "__main__":
 
 Simple enough. Now, you can just drag the slider, that represents `i` parameter and see how your sinus function chart changes as you change your parameter, like on pictures below:
 
-![Interactive-1](http://drive.google.com/uc?export=view&id=0B6IyJYTLLzzbdWlIVHo3bUdkMnc)
+![Interactive-1-1](http://drive.google.com/uc?export=view&id=0B6IyJYTLLzzbdWlIVHo3bUdkMnc)
 
-![Interactive-2](http://drive.google.com/uc?export=view&id=0B6IyJYTLLzzbT05raTZVNnVZSFU)
+![Interactive-1-2](http://drive.google.com/uc?export=view&id=0B6IyJYTLLzzbT05raTZVNnVZSFU)
 
+To end interactive session, just press refresh button.
 
+## Advanced
+
+Also, if you want so, you can display several charts. You can just call `plt.plot()` with `plt.show()` as many times as you need to. As a result, all charts will display with the same amount of controlling widgets.
+
+```Python
+from interactive_matplotlib import interactive
+import numpy as np
+from matplotlib import pylab as plt
+
+x = np.arange(0, 10, 0.02)
+
+def f(b, c):
+    plt.xlabel(c)
+    plt.plot(x, np.sin(b*x))
+    plt.show()
+    plt.xlabel(c)
+    plt.plot(x, np.tan(b*x))
+    plt.show()
+    plt.xlabel(c)
+    plt.plot(x, x ** b)
+    plt.show()
+
+interactive(f, b=(1,11,5), c="First Axis")
+```
+Now, you can simply switch between charts using left or right arrows.
+
+![Interactive-2-1](http://drive.google.com/uc?export=view&id=0B6IyJYTLLzzbdlpldkp2ZjF3Y2c)
+
+![Interactive-2-2](http://drive.google.com/uc?export=view&id=0B6IyJYTLLzzbVlJneHdQMjE1TGs)
+
+![Interactive-2-3](http://drive.google.com/uc?export=view&id=0B6IyJYTLLzzbNXBfZkJZbFNKN2c)
+
+That's all. Good luck!
