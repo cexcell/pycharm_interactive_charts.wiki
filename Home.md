@@ -1,5 +1,6 @@
 Welcome to the pycharm_interactive_charts wiki!
-# Usage
+Here's a description of how to use this 
+
 ## Basic
 For example, you have a foo function that draw some function's chart, for example, sinus.
 
